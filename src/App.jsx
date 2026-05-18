@@ -11,7 +11,7 @@ export default function App() {
     return (
       <div style={{ fontFamily: 'sans-serif', maxWidth: '600px', margin: '0 auto', padding: '40px 20px', textAlign: 'center', color: '#ffffff' }}>
         <h1 style={{ fontSize: '36px', marginBottom: '10px' }}>Arcade de Comunicación</h1>
-        <p style={{ color: '#aaa', marginBottom: '40px' }}>Selecciona un minijuego para poner a prueba tus conocimientos teóricos.</p>
+        <p style={{ color: '#aaa', marginBottom: '40px' }}>Selecciona un minijuego para poner a prueba tus conocimientos teóricos. - FES ARAGON</p>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', alignItems: 'center' }}>
           <button 
